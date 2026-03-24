@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Adv. Soaham Gajendra Bhosale</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      background-color: #0d0d0d;
+      color: #ffffff;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+    }
+    .card {
+      max-width: 400px;
+    }
+    h1 {
+      margin-bottom: 5px;
+      font-size: 24px;
+    }
+    p {
+      margin: 5px 0;
+      color: #cccccc;
+    }
+    a {
+      color: #ffffff;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Adv. Soaham Gajendra Bhosale</h1>
+    <p>Advocate, Bombay High Court</p>
+    <br>
+    <p>📞 +91 911 8900 911</p>
+    <p>✉️ advsoahambhosale@gmail.com</p>
+    <p>📍 Mumbai</p>
+  </div>
+</body>
+</html>
